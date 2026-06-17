@@ -50,7 +50,7 @@ A browser-based interface with image upload, prediction, and confidence metrics.
 streamlit run app.py
 ```
 
-Then open **http://localhost:8501** in your browser.
+Then open in your browser.
 
 ### Features
 
